@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Angular Material CSS Analyzer",
+  "version": "1.0",
+  "description": "Analyzes Angular Material components and their CSS custom properties",
+  "permissions": [
+    "activeTab"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["styles.css"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
